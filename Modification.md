@@ -129,7 +129,7 @@ This Is an Example, How I Edited Mine arrow_down
 mirror.py edited
 
 Output of Edited Mirror.py file from Bot Message
-mirror.py output
+![](https://camo.githubusercontent.com/6a217817990407dcb5e5d1f36c4e92028a0794f8adf3a8c05e9f625c27dade00/68747470733a2f2f692e6962622e636f2f4e7370544b57372f6d6972726f722d70792d6f75747075742e706e67)
 
 This is Just a Small Guide using which small small Customisations can be made in Mirror Bot.
 I Hope It is Helpful to Beginners.
