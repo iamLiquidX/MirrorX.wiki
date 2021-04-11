@@ -2,3 +2,4 @@
 2. [Changelog](https://github.com/iamLiquidX/MirrorX/wiki/Changelog)
 3. [How To Deploy](https://github.com/iamLiquidX/MirrorX/wiki/How-To-Deploy.)
 4. [Commands To Use This Bot](https://github.com/iamLiquidX/MirrorX/wiki/Commands-To-Use-This-Bot)
+5. [Modify The Bot ](https://github.com/iamLiquidX/MirrorX/wiki/Modification)
