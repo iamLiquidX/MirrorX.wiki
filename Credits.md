@@ -3,3 +3,4 @@
 3. [Archie](https://github.com/archie9211) - Added Support For Extraction Of Archives, Fixed SSL Handshake Error, Update Trackers Dynamically.
 4. [Magneto](https://github.com/magneto261290) - Added Alot Of Custimisation, Support For Custom File Names, Support For Password Protected Archives, Quality Selection Option In YTDL And Much More.
 5. [KenHV](https://github.com/KenHV) - Many Fixes And Imporovements.
+6. [Anos](https://github.com/destiny6520) - Modification/Custmisation Guide.
