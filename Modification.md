@@ -147,3 +147,28 @@ https://github.com/iamLiquidX/MirrorX/blob/master/bot/helper/ext_utils/bot_utils
 
 ### Example : This Is How It Looks ⬇️
 ![botstatus](https://i.ibb.co/tXfzWH1/bot-status-message-bot.png)
+
+
+# Customising Bot After Download Complete Message
+:octocat: In Order To Customise Bots Message after Downnload Complete, You Have to Edit `Line 149` to `Line 177` in `mirror.py` file.
+You Can Find `mirror.py` File Here ⬇️
+```
+MirrorX/bot/modules/mirror.py
+or
+https://github.com/iamLiquidX/MirrorX/blob/master/bot/modules/mirror.py
+```
+🔗 [Line 149](https://github.com/iamLiquidX/MirrorX/blob/097a69e3b7aa7e8aad0c91de8b07877933ef6f34/bot/modules/mirror.py#L149)
+
+![mirror.py](https://i.ibb.co/JtscvmM/mirror-py-init.png)
+
+### This Is an Example, How I Edited Mine ⬇️
+![mirror.py edited](https://i.ibb.co/bXrkTRf/mirror-py-edited.png)
+
+### Output of Edited Mirror.py file from Bot Message
+![mirror.py output](https://i.ibb.co/NspTKW7/mirror-py-output.png)
+
+
+
+### *This is Just a Small Guide using which small small Customisations can be made in Mirror Bot.*
+### *I Hope It is Helpful to Beginners.*
+### *If I Missed any Part, You can request for that.*
