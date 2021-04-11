@@ -1,12 +1,12 @@
 1. [Customising Bot /start Message](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Bot-start-Message)
 2. [Changing Bot Commands](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Changing-Bot-Commands)
-3. [Changing Max Allowed Downloads & Set Auto Cancel Time If No Seeders Available](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Changing-Max-Allowed-Downloads-and-Set-Auto-Cancel-Time-If-No-Seeders-Available)
-4. [Customising Bot Message When Bot Auto Cancels the Torrent Due to No Seeders are Available](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Customising-Bot-Message-When-Bot-Auto-Cancels-the-Torrent-Due-to-No-Seeders-are-Available)
-5. [Customising Bot Stats Message](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Customising-Bot-Stats-Message)
-6. [Customising Mirror Status](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Customising-Mirror-Status)
-7. [Customising Mirror Progress Bar](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Customising-Mirror-Progress-Bar)
-8. [Customising Bot status Message](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Customising-Bot-status-Message)
-9. [Customising Bot After Download Complete Message](https://github.com/iamLiquidX/MirrorX/blob/master/modificaton.md#Customising-Bot-After-Download-Complete-Message)
+3. [Changing Max Allowed Downloads & Set Auto Cancel Time If No Seeders Available](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Changing-Max-Allowed-Downloads-and-Set-Auto-Cancel-Time-If-No-Seeders-Available)
+4. [Customising Bot Message When Bot Auto Cancels the Torrent Due to No Seeders are Available](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Bot-Message-When-Bot-Auto-Cancels-the-Torrent-Due-to-No-Seeders-are-Available)
+5. [Customising Bot Stats Message](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Bot-Stats-Message)
+6. [Customising Mirror Status](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Mirror-Status)
+7. [Customising Mirror Progress Bar](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Mirror-Progress-Bar)
+8. [Customising Bot status Message](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Bot-status-Message)
+9. [Customising Bot After Download Complete Message](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Bot-After-Download-Complete-Message)
 
 
 # Customising Bot /start Message
