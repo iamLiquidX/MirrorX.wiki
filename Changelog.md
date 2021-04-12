@@ -7,4 +7,4 @@ Here Is The List Of The Changes Made To The Bot Till Now.
 6. 21/02/2021 - Listeners For Mega Added, Fix Mega Dead Links/Expired Links Crashing Bot. 
 7. 05/03/2021 - Fix Flood Wait Exceptions, Support For UpToBox Links Added.
 8. 09/03/2021 - Changed The YTDL To YTDLP For Better Support Of Indian Streaming Sites.
-9. 12/03/2021 - Alot Of Fixes & Depencies Update, Moved All Tutorials To Wiki, Fixed Speedtest Module.
+9. 12/04/2021 - Alot Of Fixes & Depencies Update, Moved All Tutorials To Wiki, Fixed Speedtest Module.
