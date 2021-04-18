@@ -8,7 +8,7 @@ Here Are Some Of The Amazing Features Of This Bot.
    Supported Archive Formats (ZIP, RAR, TAR, 7z, ISO, WIM, CAB, GZIP, BZIP2, APM, ARJ, CHM, CPIO, CramFS, DEB, DMG, FAT, HFS, LZH, LZMA, LZMA2, MBR, 
    MSI, MSLZ, NSIS, NTFS, RPM, SquashFS, UDF, VHD, XAR)
   
-Tutorial & Info About Custom Names & Password Protected Index Url Mirroring - ([Check Here](https://telegra.ph/Magneto-Python-Aria---Custom-Filename-Examples-01-20))
+   Tutorial & Info About Custom Names & Password Protected Index Url Mirroring - ([Check Here](https://telegra.ph/Magneto-Python-Aria---Custom-Filename-Examples-01-20))
 
 7. Clone Google Drive Files And Folders.
 8. Usage Of Service Account Supported, To Bypass The Limit Of 750GB For Cloning And Uploading.
