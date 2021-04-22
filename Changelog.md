@@ -10,3 +10,5 @@ Here Is The List Of The Changes Made To The Bot Till Now.
 9. 12/04/2021 - Alot Of Fixes & Depencies Update, Moved All Tutorials To Wiki, Fixed Speedtest Module.
 10. 18/04/2021 - Fixed Index Url Encode Issue Appearing In Some Cases, Added Support For Password Protected Index Urls.(Check The Feature Section For 
                  More Info And Tutorial.
+11. 22/04/2021 - Fixed First Torrent Not Starting Up Specially In Case Of RARBG, DHT Support In Aria & Refreshal Of Trackerlist And YT-DLP At Every 
+                 Reboot.
