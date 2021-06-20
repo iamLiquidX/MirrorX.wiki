@@ -21,4 +21,6 @@ status - Get Mirror Status Message
 stats - Bot Usage Stats
 help - Get Detailed Help
 log - Bot Log [owner only]
+restart - To Restart The Bot
+count - Get Details About GDrive Folder/File
 ```
