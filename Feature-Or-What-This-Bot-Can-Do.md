@@ -16,3 +16,4 @@ Here Are Some Of The Amazing Features Of This Bot.
 10. Index Link Supported.
 11. Use Of Shortner Is Supported.
 12. Deleting Of Files And Folders From Google Drive Is Supported.
+13. Make Archives Of GDrive Files And Folders. Extract Files Directly From GDrive Link.
