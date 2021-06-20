@@ -14,5 +14,6 @@ Here Is The List Of The Changes Made To The Bot Till Now.
                  Reboot.
 12. 17/05/2021 - Optimized The Docker Image Size (Around 650MB Now Compared To 2.4GB Earlier), Check & Update Mega SDK On Every Container Restart, Started 
                  FFMPEG Static Build
-13. 20/06/2021 - Added Support For Making Archives & Extracting Archives From GDrive Links.Counting Feature Is Also Addded. Added Fembed Site Support.(As 
-                 this site allows multiple domains to be added, please convert domains those to feurl.com - Like fembed.xyz/f/xyz to feurl.com/f/xyz )
+13. 20/06/2021 - Added Support For Archiving & Extraction Of Archives From GDrive Links.Counting Feature Is Also Addded. Added Fembed Site Support.(As 
+                 this site allows multiple domains to be added, please convert domains those to feurl.com - Like fembed.xyz/f/xyz to feurl.com/f/xyz ). 
+                 For Count Feature Use /count Command And For Archiving & Extraction Of Archives Use Normal Tarmirror & Unzipmirror.
