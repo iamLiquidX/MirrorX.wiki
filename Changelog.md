@@ -17,3 +17,5 @@ Here Is The List Of The Changes Made To The Bot Till Now.
 13. 20/06/2021 - Added Support For Archiving & Extraction Of Archives From GDrive Links.Counting Feature Is Also Addded. Added Fembed Site Support.(As 
                  this site allows multiple domains to be added, please convert domains those to feurl.com - Like fembed.xyz/f/xyz to feurl.com/f/xyz ). 
                  For Count Feature Use /count Command And For Archiving & Extraction Of Archives Use Normal Tarmirror & Unzipmirror.
+14. 02/07/2021 - Publish as a package. Megasdkrest for better mega support, Deployment to VPS made easy, Remove unused files, Ready made Docker image 
+                 for Raspberry Pi (Only arm64) and Will not work on Raspbian OS use Ubuntu 20.04 64Bit
