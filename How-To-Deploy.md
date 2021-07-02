@@ -3,24 +3,35 @@ Deploying The Bot Is Easy, You Can Follow The Steps To Deploy Ur Own Bot. These 
 ## 1. Install Python & Docker.
 
  
-   A. Installing Docker - 
+   A. Install Docker
+
       ```
-       sudo snap install docker 
+      curl -sSL https://get.docker.com | sudo sh
+      sudo usermod -aG docker ${USER} 
+      ```
+   B. Restart you SSH Terminal or Reboot your instance
+
+   C. Installing Python and pip
+
+      ```
+      sudo apt install python3 python3-pip
       ```
 
-   B. Installing Python -
+   D. Install Docker Compose 
+
       ```
-       sudo apt install python3 
+      pip3 install docker-compose 
       ```
 
-
-## 2. Clone The Repo.
+## 2. Getting things ready
    
 ```
-git clone https://github.com/iamLiquidX/MirrorX
-cd MirrorX
+mkdir mirrorx
+cd mirrorx
+wget -q https://raw.githubusercontent.com/iamLiquidX/MirrorX/master/config_sample.env -O config.env
+wget -q https://raw.githubusercontent.com/iamLiquidX/MirrorX/master/docker-compose.yml -O compose.yml
 ```
-
+Everything is given Clearly in docker-compose.yml
 
 ## 3. Setting Up Config File.
 
@@ -84,22 +95,24 @@ Note: You can limit maximum concurrent downloads by changing the value of MAX_CO
 - Finally, run the script to generate token file (token.pickle) for Google Drive:
 ```
 pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
-python3 generate_drive_token.py
+python3 utils/generate_drive_token.py
 ```
 
 ## 5. Starting The Bot.
 
+- Keep `compose.yml` and `config.env` in the same directory and change to the directory
+- `accounts` or `tokens` can be in any folder but the paths must be correctly mapped in `compose.yml`
 - Start docker daemon (skip if already running):
 ```
 sudo dockerd
 ```
-- Build Docker image:
+- Run the image using compose:
 ```
-sudo docker build . -t mirrorx
+sudo docker-compose up
 ```
-- Run the image:
+or
 ```
-sudo docker run mirrorx
+sudo docker-compose up -d
 ```
 ## Enjoy Ur Bot. Down Are Some Optional Steps.
 
@@ -110,25 +123,25 @@ Many thanks to [AutoRClone](https://github.com/xyou365/AutoRclone) for the scrip
 Step 1. Generate service accounts [What is service account](https://cloud.google.com/iam/docs/service-accounts)
 ---------------------------------
 Let us create only the service accounts that we need. 
-**Warning:** abuse of this feature is not the aim of autorclone and we do **NOT** recommend that you make a lot of projects, just one project and 100 sa allow you plenty of use, its also possible that overabuse might get your projects banned by google. 
+**Warning:** abuse of this feature is not the aim of autorclone and we do **NOT** recommend that you make a lot of projects, just one project and 100 sa allow you plenty of use, its also possible that over abuse might get your projects banned by google. 
 
 ```
 Note: 1 service account can copy around 750gb a day, 1 project makes 100 service accounts so thats 75tb a day, for most users this should easily suffice. 
 ```
 
-`python3 gen_sa_accounts.py --quick-setup 1 --new-only`
+`python3 utils/gen_sa_accounts.py --quick-setup 1 --new-only`
 
 A folder named accounts will be created which will contain keys for the service accounts created
 
 NOTE: If you have created SAs in past from this script, you can also just re download the keys by running:
 ```
-python3 gen_sa_accounts.py --download-keys project_id
+python3 utils/gen_sa_accounts.py --download-keys project_id
 ```
 
 ### Add all the service accounts to the Team Drive or folder
 - Run:
 ```
-python3 add_to_team_drive.py -d SharedTeamDriveSrcID
+python3 utils/add_to_team_drive.py -d SharedTeamDriveSrcID
 ```
 
 
