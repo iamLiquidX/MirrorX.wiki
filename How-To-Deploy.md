@@ -5,23 +5,23 @@ Deploying The Bot Is Easy, You Can Follow The Steps To Deploy Ur Own Bot. These 
  
    A. Install Docker
 
-      ```
-      curl -sSL https://get.docker.com | sudo sh
-      sudo usermod -aG docker ${USER} 
-      ```
+``` 
+    curl -sSL https://get.docker.com | sudo sh
+    sudo usermod -aG docker ${USER} 
+```
    B. Restart you SSH Terminal or Reboot your instance
 
    C. Installing Python and pip
 
-      ```
+```
       sudo apt install python3 python3-pip
-      ```
+```
 
    D. Install Docker Compose 
 
-      ```
+```
       pip3 install docker-compose 
-      ```
+```
 
 ## 2. Getting things ready
    
@@ -80,7 +80,7 @@ Note :- Above are the supported url shorteners.
 
 - **SHORTENER_API**: Fill your shortener api key if you are using shortener.
 
-Note: You can limit maximum concurrent downloads by changing the value of MAX_CONCURRENT_DOWNLOADS in aria.sh. By default, it's set to 4
+Note: You can limit maximum concurrent downloads by changing the value of MAX_CONCURRENT_DOWNLOADS in aria.conf which in /bot/data folder now. By default, it's set to 4
 
 ## 4. Getting Google OAuth API Credential File
 
@@ -98,10 +98,12 @@ pip install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 python3 utils/generate_drive_token.py
 ```
 
-## 5. Starting The Bot.
-
 - Keep `compose.yml` and `config.env` in the same directory and change to the directory
 - `accounts` or `tokens` can be in any folder but the paths must be correctly mapped in `compose.yml`
+
+## 5. Starting The Bot.
+
+
 - Start docker daemon (skip if already running):
 ```
 sudo dockerd
