@@ -101,7 +101,39 @@ python3 utils/generate_drive_token.py
 - Keep `compose.yml` and `config.env` in the same directory and change to the directory
 - `accounts` or `tokens` can be in any folder but the paths must be correctly mapped in `compose.yml`
 
-## 5. Starting The Bot.
+## 5.Setting Up Service Accounts/Token.
+
+-First of get you current directory by using `pwd` command.
+
+-Now if you are using service accounts, edit the `compose.yml` using `nano compose.yml`, go to volumes section and add the accounts folder in volumes as shown below. In my case accounts folder was in /root/mirror/accounts. It can be different for you.
+
+Example-
+
+   Before Edit-
+
+![Before](https://i.ibb.co/DYgYcW6/Screenshot-33.png)
+
+   After Edit-
+
+ ![After Edit](https://i.ibb.co/HPMpvj3/Screenshot-34.png)
+
+- If you are using token.pickle and credential.json method, Then uncomment and the token.pickle and credential.json line by removing the # infront of them.
+- Now Edit edit the location of token.pickle & credential.json file. In my case bot files were in /root/mirrorx.
+
+Example-
+
+  Before Edit-
+
+![Before Edit](https://i.ibb.co/FwZMVbp/Screenshot-35.png)
+
+  After Edit-
+
+![After Edit](https://i.ibb.co/KG3Dg9T/Screenshot-36.png)
+
+- Now Start The Bot.
+  
+
+## 6. Starting The Bot.
 
 
 - Start docker daemon (skip if already running):
