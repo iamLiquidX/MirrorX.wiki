@@ -18,4 +18,4 @@ Here Is The List Of The Changes Made To The Bot Till Now.
                  this site allows multiple domains to be added, please convert domains those to feurl.com - Like fembed.xyz/f/xyz to feurl.com/f/xyz ). 
                  For Count Feature Use /count Command And For Archiving & Extraction Of Archives Use Normal Tarmirror & Unzipmirror.
 14. 02/07/2021 - Publish as a package. Megasdkrest for better mega support, Deployment to VPS made easy, Remove unused files, Ready made Docker image 
-                 for Raspberry Pi (Only arm64) and Will not work on Raspbian OS use Ubuntu 20.04 64Bit
+                 for Raspberry Pi (Only arm64) and Will not work on Raspbian OS use Ubuntu 20.04 64Bit. Bot Is Also Alot Lightweight Now, Thanks To MegaRest, Around 250 MB Compress Image Size.
