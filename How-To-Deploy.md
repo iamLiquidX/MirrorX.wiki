@@ -103,7 +103,7 @@ python3 utils/generate_drive_token.py
 
 ## 5.Setting Up Service Accounts/Token.
 
--First of get you current directory by using `pwd` command.
+-First, get you current directory by using `pwd` command.
 
 -Now if you are using service accounts, edit the `compose.yml` using `nano compose.yml`, go to volumes section and add the accounts folder in volumes as shown below. In my case accounts folder was in /root/mirror/accounts. It can be different for you.
 
