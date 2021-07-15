@@ -80,7 +80,7 @@ Note :- Above are the supported url shorteners.
 
 - **SHORTENER_API**: Fill your shortener api key if you are using shortener.
 
-Note: You can limit maximum concurrent downloads by changing the value of MAX_CONCURRENT_DOWNLOADS in aria.conf which in /bot/data folder now. By default, it's set to 4
+Note: You can limit maximum concurrent downloads by changing the value of MAX_CONCURRENT_DOWNLOADS in config.env now. By default, it's set to 4
 
 ## 4. Getting Google OAuth API Credential File
 
