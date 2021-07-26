@@ -17,10 +17,11 @@ Deploying The Bot Is Easy, You Can Follow The Steps To Deploy Ur Own Bot. These 
       sudo apt install python3 python3-pip
 ```
 
-   D. Install Docker Compose 
+   D. Install PIP & Docker Compose 
 
 ```
-      pip3 install docker-compose 
+     sudo apt-get -y install python3-pip
+     sudo pip3 install docker-compose
 ```
 
 ## 2. Getting things ready
