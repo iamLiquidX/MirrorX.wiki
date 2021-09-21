@@ -1,5 +1,5 @@
 
-#Modification Guide Only Works On Archive Branch As Of Now.Use Archive Branch If U Wanna Do Modification.
+Notice - Modification Guide Only Works On Archive Branch As Of Now.Use Archive Branch If U Wanna Do Modification.
 
 
 # A Guide On How To Customise Bot Further for Personal Use.
