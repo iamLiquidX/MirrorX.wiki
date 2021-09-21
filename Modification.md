@@ -1,3 +1,7 @@
+
+#Modification Guide Only Works On Archive Branch As Of Now.Use Archive Branch If U Wanna Do Modification.
+
+
 # A Guide On How To Customise Bot Further for Personal Use.
 
 1. [Customising Bot /start Message](https://github.com/iamLiquidX/MirrorX/wiki/Modification#Customising-Bot-start-Message)
